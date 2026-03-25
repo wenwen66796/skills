@@ -1,0 +1,4 @@
+version: 1
+display_name: "Split Agent Workflow"
+short_description: "Repo-local Claude-review/Codex-implement workflow templates."
+default_prompt: "Set up a repo-local split-agent workflow with planner/reviewer, worker, handoffs, and an orchestrator loop."
